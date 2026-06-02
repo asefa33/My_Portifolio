@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Disallow sensitive files
+Disallow: /contact_handler.php
+Disallow: /contact_log.txt
+Disallow: /.git/
+Disallow: /.vscode/
+
+# Allow important files
+Allow: /css/
+Allow: /img/
+Allow: /assets/
+
+# Sitemap
+Sitemap: https://asefaniguse.com/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
